@@ -2,6 +2,10 @@
 
 # Laravel Rust Dub
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-dub?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-dub/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dub/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-dub/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-dub?style=flat-square)](LICENSE.md)
+
 [Dub.co](https://dub.co/) API client for [Laravel for Rust](https://laravel.com/rust): short links (create, list, info, update, delete, bulk create) and click analytics, by country and by device.
 
 Rust port of [jeffersongoncalves/laravel-dub](https://github.com/jeffersongoncalves/laravel-dub). The PHP package logs and returns `null` on failure and throws only on 429; here every failure is an `Err`, with `DubError::RateLimited { retry_after }` for 429.

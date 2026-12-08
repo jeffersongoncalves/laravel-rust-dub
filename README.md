@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-dub](https://github.com/jeffersongoncal
 
 ```toml
 [dependencies]
-laravel-rust-dub = { git = "https://github.com/jeffersongoncalves/laravel-rust-dub" }
+laravel-rust-dub = "0.1"
 ```
 
 ```rust
